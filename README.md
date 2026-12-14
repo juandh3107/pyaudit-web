@@ -1,6 +1,9 @@
 # PyAudit — Auditor Técnico Web, SEO y Seguridad (Python + Vercel)
 
-Aplicación web full-stack con **backend serverless en Python 3** (`/api/audit.py`) desplegable directamente en **Vercel** sin dependencias externas.
+🌐 **Demo en vivo:** https://pyaudit-web.vercel.app  
+🔌 **Endpoint API:** `GET https://pyaudit-web.vercel.app/api/audit?url=https://example.com`
+
+Aplicación web full-stack con **backend serverless en Python 3** (`/api/audit.py`) desplegada en **Vercel** sin dependencias externas.
 
 ## Qué analiza el endpoint Python (`/api/audit`)
 - **Validación SSRF:** bloquea direcciones locales/privadas antes de realizar peticiones salientes.
@@ -15,6 +18,3 @@ Aplicación web full-stack con **backend serverless en Python 3** (`/api/audit.p
 python3 dev_server.py
 # Abre http://127.0.0.1:8770
 ```
-
-## Despliegue en Vercel
-Importa este repositorio en [vercel.com](https://vercel.com) (Vercel detecta automáticamente `api/audit.py` como función serverless Python y sirve el frontend estático).
